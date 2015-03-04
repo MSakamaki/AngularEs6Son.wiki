@@ -27,12 +27,13 @@
 ```
 GET    /api/beans
 POST   /api/beans
-PUT    /api/beans/:brand
-DELETE /api/beans/:brand
+PUT    /api/beans/:id
+DELETE /api/beans/:id
 ```
 
 |  ID | 説明 |
 |------------|---|
+| id | 豆ID |
 | brand | 銘柄 |
 | amount | 数量 |
 | importDate | 輸入日 |
