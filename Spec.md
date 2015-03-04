@@ -3,7 +3,7 @@
 
 ## 概要
 
-ユーザーの登録と更新、削除が出来る。
+コーヒー豆在庫の登録と更新、削除が出来る。
 
 ### 画面一覧と機能
 
@@ -22,30 +22,30 @@
 
 ### API仕様
 
-#### メンバー一覧取得
+#### 豆在庫一覧取得
 
 ```
-GET    /api/members
-POST   /api/members
-PUT    /api/members/:id
-DELETE /api/members/:id
+GET    /api/beans
+POST   /api/beans
+PUT    /api/beans/:id
+DELETE /api/beans/:id
 ```
 
 |  ID | 説明 |
 |------------|---|
-| id | 顧客ID |
-| name | 顧客名 |
-| register | 登録日 |
-| update | 更新日 |
-| country | 所属国コード |
+| id | 豆ID |
+| brand | 銘柄 |
+| amount | 数量 |
+| importDate | 輸入日 |
+| region | 産地 |
 
-#### 国コード一覧取得
+#### 産地コード一覧取得
 
 ```
-GET    /api/countrys
+GET    /api/regions
 ```
 
 |  ID | 説明 |
 |------------|---|
 | name | 国名 |
-| code | 国コード |
+| id | 国コード |
